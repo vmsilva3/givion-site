@@ -88,6 +88,12 @@ header .botao{min-height:40px;padding:0 18px;font-size:14px}
 .painel li{padding:10px 0;border-top:1px solid #e3e7ef}
 .painel img{display:block;width:100%;height:auto;border:1px solid #cfd5e2;box-shadow:0 30px 50px -28px rgba(10,26,47,.5)}
 .nota{margin-top:14px;font-size:13px;color:#5b6476}
+.preco{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 40px;margin-top:72px;padding:40px 0 0;border-top:6px solid var(--azul);align-items:start}
+.preco .valor{font:700 clamp(3.4rem,8vw,5.6rem)/1 var(--titulo)}
+.preco .valor small{font:500 1.1rem var(--texto);color:#404859}
+.preco h3{font-size:1.7rem}
+.preco p{max-width:56ch;margin-top:12px;color:#333a49}
+.preco .botao{margin-top:24px}
 .dores{margin-top:96px}
 .dores h3{font-size:1.7rem}
 .dores dl{margin-top:28px}
@@ -128,7 +134,7 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
 @media (max-width:900px){
   nav{display:none}
   header .botao{margin-left:auto}
-  .abertura .largura,.painel,.dores dl div,.contato .largura,.manifesto .texto{grid-template-columns:minmax(0,1fr)}
+  .abertura .largura,.painel,.dores dl div,.preco,.contato .largura,.manifesto .texto{grid-template-columns:minmax(0,1fr)}
   .cubo{max-width:220px;order:-1}
   .abertura{padding-top:32px}
   .servico{grid-template-columns:48px 1fr;gap:12px 20px}
@@ -268,6 +274,15 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
       <img src="https://givtec.vercel.app/site/prints/etiquetas.webp" width="1600" height="1000" loading="lazy" alt="Tela de Etiquetas do Givtec">
     </div>
     <p class="nota">Telas do sistema, com dados de exemplo.</p>
+
+    <div class="preco">
+      <p class="valor">R$ 59 <small>por mês</small></p>
+      <div>
+        <h3>Um plano só, com tudo incluído</h3>
+        <p>Equipe sem limite de usuários. R$ 59 é o preço de lançamento para as primeiras lojas; quem entrar depois paga o preço cheio.</p>
+        <a class="botao" href="#contato" data-assunto="Assinar o Givtec">Quero assinar</a>
+      </div>
+    </div>
 
     <div class="dores">
       <h3>O que ele resolve no dia a dia da loja</h3>
