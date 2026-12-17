@@ -333,10 +333,11 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
   <div class="largura">
     <div>
       <h2>Vamos construir o que vem a seguir</h2>
-      <p>Conte em poucas linhas o que você precisa. A mensagem já vai pronta, é só enviar.</p>
+      <p>Conte em poucas linhas o que você precisa e deixe seu e-mail para a gente responder.</p>
     </div>
-    <form id="form">
-      <label>Seu nome<input name="nome" autocomplete="name" required></label>
+    <form id="form" method="post">
+      <label>Seu nome<input name="nome" autocomplete="name" maxlength="120" required></label>
+      <label>Seu e-mail<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
       <label>O que você procura
         <select name="assunto">
           <option>Sistema ou plataforma</option>
@@ -346,9 +347,10 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
           <option>Outro assunto</option>
         </select>
       </label>
-      <label>Mensagem<textarea name="mensagem" required></textarea></label>
+      <label>Mensagem<textarea name="mensagem" maxlength="4000" required></textarea></label>
       <button class="botao" type="submit">Enviar mensagem</button>
       <p id="aviso" role="status"></p>
+      <a href="https://wa.me/5519996153852">Prefiro falar pelo WhatsApp</a>
     </form>
   </div>
 </section>
@@ -363,27 +365,51 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
 </footer>
 
 <script>
-// PREENCHA antes de publicar. WhatsApp: só números, com 55 + DDD.
-const CONTATO = { whatsapp: "5519996153852", email: "" };
+const emailjs = {
+  service_id: "service_aignddo",
+  template_id: "template_t3v4tej",
+  user_id: "aSWsIF8r6YVJX8csV",
+};
 
 document.getElementById("ano").textContent = new Date().getFullYear();
 
 const form = document.getElementById("form");
-document.querySelectorAll("[data-assunto]").forEach(a =>
-  a.addEventListener("click", () => form.assunto.value = a.dataset.assunto));
+const aviso = document.getElementById("aviso");
+const enviar = form.querySelector('button[type="submit"]');
+document.querySelectorAll("[data-assunto]").forEach(link => {
+  link.addEventListener("click", () => form.elements.assunto.value = link.dataset.assunto);
+});
 
-form.addEventListener("submit", e => {
-  e.preventDefault();
-  const texto = `Olá, GIVION! Sou ${form.nome.value}.\nAssunto: ${form.assunto.value}\n\n${form.mensagem.value}`;
-  const aviso = document.getElementById("aviso");
-  if (CONTATO.whatsapp) {
-    window.open(`https://wa.me/${CONTATO.whatsapp}?text=${encodeURIComponent(texto)}`, "_blank", "noopener");
-    aviso.textContent = "Abrimos o WhatsApp com a sua mensagem. Confirme o envio por lá.";
-  } else if (CONTATO.email) {
-    location.href = `mailto:${CONTATO.email}?subject=${encodeURIComponent(form.assunto.value)}&body=${encodeURIComponent(texto)}`;
-    aviso.textContent = "Abrimos o seu e-mail com a mensagem. Confirme o envio por lá.";
-  } else {
-    aviso.textContent = "A mensagem não foi enviada: o canal de contato do site ainda não foi configurado.";
+form.addEventListener("submit", async event => {
+  event.preventDefault();
+  if (enviar.disabled) return;
+
+  const campos = new FormData(form);
+  const template_params = {};
+  for (const nome of ["nome", "email", "assunto", "mensagem"]) {
+    template_params[nome] = campos.get(nome).trim();
+  }
+  if (!template_params.nome || !template_params.mensagem) {
+    aviso.textContent = "Preencha seu nome e sua mensagem.";
+    return;
+  }
+
+  enviar.disabled = true;
+  aviso.textContent = "Enviando mensagem…";
+  try {
+    const resposta = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ...emailjs, template_params }),
+    });
+    if (!resposta.ok) throw new Error("Falha no envio");
+
+    form.reset();
+    aviso.textContent = "Mensagem enviada. Obrigado pelo contato!";
+  } catch {
+    aviso.textContent = "Não foi possível enviar a mensagem. Tente de novo ou fale pelo WhatsApp.";
+  } finally {
+    enviar.disabled = false;
   }
 });
 
