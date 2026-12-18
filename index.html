@@ -151,6 +151,33 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
   .abas button{padding:10px 8px;font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cubo path{animation:none}}
+
+/* ---- protótipo de animações ---- */
+.cubo{cursor:pointer}
+.cubo g{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+
+.anima .servico svg path{stroke-dasharray:1;stroke-dashoffset:1}
+.anima .servico.visto svg path{animation:riscar 1.4s ease forwards}
+.anima .servico.visto:hover svg path{animation:riscar-de-novo .9s ease forwards}
+@keyframes riscar{to{stroke-dashoffset:0}}
+@keyframes riscar-de-novo{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
+.painel:not([hidden]) img{animation:revelar .8s cubic-bezier(.6,0,.2,1) both}
+@keyframes revelar{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+
+.anima .passos li{border-top-color:var(--linha);position:relative}
+.anima .passos li::after{content:"";position:absolute;left:0;top:-3px;height:3px;width:calc(100% + 28px);background:var(--azul);
+  transform:scaleX(0);transform-origin:left;transition:transform .55s linear;transition-delay:calc(var(--i)*.55s)}
+.anima .passos li:last-child::after{width:100%}
+.anima .passos li::before{opacity:.25;transition:opacity .4s;transition-delay:calc(var(--i)*.55s)}
+.anima .passos.visto li::after{transform:scaleX(1)}
+.anima .passos.visto li::before{opacity:1}
+
+.anima .manifesto h2 span{clip-path:inset(-10% 100% -10% 0);transition:clip-path .9s cubic-bezier(.6,0,.2,1)}
+.anima .manifesto h2 span+span{transition-delay:.55s}
+.anima .manifesto h2.visto span{clip-path:inset(-10% 0 -10% 0)}
+
+@media (max-width:900px){.anima .passos li::after{width:100%}}
 </style>
 </head>
 <body>
@@ -433,6 +460,48 @@ abas.forEach((b, i) => {
     abrir(alvo); alvo.focus();
   });
 });
+</script>
+
+<script>
+// protótipo de animações
+(() => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.documentElement.classList.add("anima");
+
+  // o G se desmonta conforme o mouse chega perto; no toque, um toque abre e outro fecha
+  const cubo = document.querySelector(".cubo");
+  const blocos = [...cubo.querySelectorAll("path")].map(p => {
+    const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    p.before(g); g.append(p);
+    return { g, x: parseFloat(p.style.getPropertyValue("--x")), y: parseFloat(p.style.getPropertyValue("--y")) };
+  });
+  const abrir = f => blocos.forEach(b => b.g.style.transform = `translate(${b.x * f * .5}px, ${b.y * f * .5}px)`);
+  cubo.addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse") return;
+    const r = cubo.getBoundingClientRect();
+    const d = Math.hypot(e.clientX - r.left - r.width / 2, e.clientY - r.top - r.height / 2) / (r.width / 2);
+    abrir(Math.max(0, 1 - d * .7));
+  });
+  cubo.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") abrir(0); });
+  let aberto = false;
+  cubo.addEventListener("pointerup", e => { if (e.pointerType !== "mouse") abrir((aberto = !aberto) ? .8 : 0); });
+
+  document.querySelectorAll(".servico svg path").forEach(p => p.setAttribute("pathLength", "1"));
+  document.querySelectorAll(".passos li").forEach((li, i) => li.style.setProperty("--i", i));
+
+  const olho = new IntersectionObserver(itens => itens.forEach(i => {
+    if (i.isIntersecting) { i.target.classList.add("visto"); olho.unobserve(i.target); }
+  }), { threshold: .5 });
+  document.querySelectorAll(".servico, .passos, .manifesto h2").forEach(el => olho.observe(el));
+
+  // baixa as telas do Givtec antes de a seção chegar, para a revelação não abrir um quadro vazio
+  const antes = new IntersectionObserver(([i]) => {
+    if (!i.isIntersecting) return;
+    document.querySelectorAll(".painel img").forEach(img => img.loading = "eager");
+    antes.disconnect();
+  }, { rootMargin: "1200px 0px" });
+  antes.observe(document.getElementById("givtec"));
+})();
 </script>
 </body>
 </html>
