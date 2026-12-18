@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GIVION | Software, aplicativos e jogos sob medida</title>
-<meta name="description" content="A GIVION desenvolve sistemas, plataformas, aplicativos, sites e jogos. Criadora do Givtec, o sistema de gestão para lojas de celular.">
+<title>GIVION | Soluções digitais e produtos próprios</title>
+<meta name="description" content="A GIVION transforma ideias e desafios em soluções digitais: sistemas, plataformas, aplicativos, sites e jogos. Criadora do Givtec.">
 <meta name="theme-color" content="#0F1115">
 <link rel="icon" href="simbolo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,6 +56,7 @@ header .botao{min-height:40px;padding:0 18px;font-size:14px}
   -webkit-mask:radial-gradient(60% 75% at 76% 48%,#000,transparent);mask:radial-gradient(60% 75% at 76% 48%,#000,transparent)}
 .abertura .largura{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
 .abertura h1{font-size:clamp(2.3rem,5vw,4.1rem);text-transform:uppercase;letter-spacing:.005em}
+.abertura .assinatura-topo{margin:0 0 18px;font:600 1.15rem var(--titulo);color:var(--azul-claro)}
 .abertura p{margin:26px 0 34px;max-width:52ch;color:var(--cinza);font-size:1.1rem}
 .acoes{display:flex;flex-wrap:wrap;gap:14px}
 .cubo{width:100%;max-width:430px;margin-inline:auto;display:block;overflow:visible;filter:drop-shadow(0 30px 60px rgba(0,102,255,.35))}
@@ -110,7 +111,7 @@ header .botao{min-height:40px;padding:0 18px;font-size:14px}
 
 /* manifesto */
 .manifesto{background:var(--azul)}
-.manifesto h2{font-size:clamp(2.2rem,7.4vw,5.6rem);text-transform:uppercase;line-height:1.02}
+.manifesto h2{font-size:clamp(2rem,5.6vw,4.4rem);text-transform:uppercase;line-height:1.02}
 .manifesto h2 span{display:block}
 .manifesto .texto{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:48px;font-size:1.1rem}
 .valores{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:72px;list-style:none}
@@ -171,11 +172,11 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
       </svg>
     </a>
     <nav aria-label="Principal">
-      <a href="#servicos">Serviços</a>
+      <a href="#servicos">Soluções</a>
       <a href="#givtec">Givtec</a>
       <a href="#empresa">A GIVION</a>
     </nav>
-    <a class="botao" href="#contato">Falar com a gente</a>
+    <a class="botao" href="#contato">Fale conosco</a>
   </div>
 </header>
 
@@ -183,11 +184,12 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
 <section class="abertura" id="inicio">
   <div class="largura">
     <div>
+      <p class="assinatura-topo">GIVION — Beyond Technology</p>
       <h1>Tecnologia que transforma possibilidades em realidade</h1>
-      <p>A GIVION desenvolve sistemas, plataformas, aplicativos e jogos. Você chega com a ideia ou com o problema, a gente projeta, constrói e coloca no ar.</p>
+      <p>Transformamos ideias e desafios em soluções digitais. Unimos estratégia, design e tecnologia para desenvolver produtos que geram resultados reais.</p>
       <div class="acoes">
-        <a class="botao" href="#contato">Contar meu projeto</a>
-        <a class="botao vazado" href="#givtec">Conhecer o Givtec</a>
+        <a class="botao" href="#contato">Contar meu projeto <span aria-hidden="true">&nbsp;↗</span></a>
+        <a class="botao vazado" href="#givtec">Conhecer o Givtec <span aria-hidden="true">&nbsp;↗</span></a>
       </div>
     </div>
     <svg class="cubo" viewBox="14 4 172 192" role="img" aria-label="Símbolo da GIVION, um G formado por blocos">
@@ -207,33 +209,33 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
 <section class="servicos" id="servicos">
   <div class="largura">
     <div class="cabeca">
-      <h2>O que a gente constrói</h2>
-      <p>Do sistema que organiza uma empresa ao jogo que prende a atenção. Cada projeto é desenhado para o uso que vai ter.</p>
+      <h2>Nossas soluções</h2>
+      <p>De sistemas que impulsionam negócios a experiências digitais que conectam pessoas.</p>
     </div>
     <article class="servico">
       <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 9h40v30H4zM4 16h40M19 23l-6 5 6 5M29 23l6 5-6 5"/></svg>
       <h3>Sistemas e plataformas</h3>
       <p>Sistemas de gestão, painéis, portais e SaaS. Para trocar planilha e retrabalho por um fluxo que a sua equipe consegue seguir.</p>
-      <a href="#contato" data-assunto="Sistema ou plataforma">Orçar um sistema</a>
+      <a href="#contato" data-assunto="Sistema ou plataforma">Desenvolver meu projeto</a>
     </article>
     <article class="servico">
       <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 4h20v40H14zM21 38h6M20 10h8"/></svg>
       <h3>Aplicativos e sites</h3>
       <p>Aplicativos, sites institucionais e páginas de venda, feitos para abrir rápido e funcionar bem no celular, no tablet e no computador.</p>
-      <a href="#contato" data-assunto="Aplicativo ou site">Orçar um app ou site</a>
+      <a href="#contato" data-assunto="Aplicativo ou site">Criar meu aplicativo ou site</a>
     </article>
     <article class="servico">
       <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 14h20c8 0 11 22 5 22-4 0-5-6-9-6H18c-4 0-5 6-9 6-6 0-3-22 5-22zM16 19v8M12 23h8M31 21h.1M35 25h.1"/></svg>
       <h3>Jogos</h3>
       <p>Jogos e experiências interativas, do conceito à publicação, inclusive para marcas que querem ser lembradas.</p>
-      <a href="#contato" data-assunto="Jogo">Orçar um jogo</a>
+      <a href="#contato" data-assunto="Jogo">Desenvolver meu jogo</a>
     </article>
   </div>
 </section>
 
 <section class="produto" id="givtec">
   <div class="largura">
-    <p class="marca-produto">Givtec</p>
+    <p class="marca-produto">Givtec, um produto próprio da GIVION</p>
     <h2>Cada aparelho pelo IMEI. Cada venda com o lucro de verdade.</h2>
     <p class="intro">O nosso sistema por assinatura para loja de celular: estoque por IMEI, venda com troca, assistência técnica, caixa e a taxa da maquininha já na conta. Funciona no computador e no celular do balcão.</p>
     <div class="acoes">
@@ -300,31 +302,31 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
 <section class="processo">
   <div class="largura">
     <div class="cabeca">
-      <h2>Como um projeto anda com a gente</h2>
-      <p>Você vê o produto antes de ele ficar pronto e opina enquanto ainda é barato mudar.</p>
+      <h2>Como transformamos ideias em soluções</h2>
+      <p>Da estratégia ao desenvolvimento, da ideia à evolução. Você valida o produto antes de ele ficar pronto, quando mudar ainda custa pouco.</p>
     </div>
     <ol class="passos">
-      <li><h3>Conversa</h3><p>Entendemos o negócio, quem vai usar e o que precisa mudar. Daí sai o escopo.</p></li>
+      <li><h3>Descoberta</h3><p>Entendemos o negócio, quem vai usar e qual desafio resolver. Dessa análise sai o escopo.</p></li>
       <li><h3>Protótipo</h3><p>Desenhamos as telas para você clicar e ajustar antes de a programação começar.</p></li>
-      <li><h3>Entregas em partes</h3><p>Construímos por etapas, cada uma testada e pronta para usar.</p></li>
-      <li><h3>No ar e evoluindo</h3><p>Publicamos, acompanhamos o uso e planejamos as próximas melhorias com você.</p></li>
+      <li><h3>Desenvolvimento</h3><p>Construímos por etapas, cada uma testada e pronta para usar.</p></li>
+      <li><h3>Lançamento e evolução</h3><p>Publicamos, acompanhamos o uso e planejamos as próximas melhorias com você.</p></li>
     </ol>
   </div>
 </section>
 
 <section class="manifesto" id="empresa">
   <div class="largura">
-    <h2><span>Nós criamos.</span><span>Nós inovamos.</span><span>Nós somos Givion.</span></h2>
+    <h2><span>Tecnologia com propósito.</span><span>Inovação sem limites.</span></h2>
     <div class="texto">
-      <p>O futuro não acontece sozinho. Ele é projetado, desenvolvido e construído por quem tem coragem de transformar ideias em realidade.</p>
-      <p>Somos uma empresa de tecnologia que cria soluções digitais, softwares, plataformas e experiências interativas. Também fazemos nossos próprios produtos, como o Givtec.</p>
+      <p>Somos uma empresa de tecnologia dedicada a transformar ideias em soluções digitais. Desenvolvemos softwares, plataformas, aplicativos e experiências interativas, além de criar produtos próprios que resolvem desafios reais, como o Givtec.</p>
+      <p>Nossa essência está em conectar criatividade, engenharia e visão estratégica para construir o que vem a seguir.</p>
     </div>
     <ul class="valores">
-      <li><strong>Inovação</strong>Procuramos o jeito melhor, não só o jeito de sempre.</li>
-      <li><strong>Desempenho</strong>Produto rápido e leve para quem usa o dia inteiro.</li>
-      <li><strong>Confiança</strong>Dados protegidos, testes e cópias de segurança.</li>
-      <li><strong>Criatividade</strong>Cada solução com a cara do problema que resolve.</li>
-      <li><strong>Evolução</strong>Entregar é o começo; o produto continua melhorando.</li>
+      <li><strong>Inovação</strong>Questionamos o convencional para encontrar novas possibilidades.</li>
+      <li><strong>Desempenho</strong>Desenvolvemos soluções eficientes, rápidas e escaláveis.</li>
+      <li><strong>Confiança</strong>Priorizamos segurança, qualidade e confiabilidade.</li>
+      <li><strong>Criatividade</strong>Transformamos desafios complexos em experiências intuitivas.</li>
+      <li><strong>Evolução</strong>Aprimoramos continuamente cada solução que desenvolvemos.</li>
     </ul>
   </div>
 </section>
@@ -332,8 +334,8 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
 <section class="contato" id="contato">
   <div class="largura">
     <div>
-      <h2>Vamos construir o que vem a seguir</h2>
-      <p>Conte em poucas linhas o que você precisa e deixe seu e-mail para a gente responder.</p>
+      <h2>Seu próximo projeto começa aqui</h2>
+      <p>Conte em poucas linhas o que você precisa e deixe seu e-mail para respondermos.</p>
     </div>
     <form id="form" method="post">
       <label>Seu nome<input name="nome" autocomplete="name" maxlength="120" required></label>
