@@ -418,7 +418,7 @@ body:has(.portfolio-trailer[open]),body:has(.portfolio-gallery[open]){overflow:h
         <h2>Our Matsuri</h2>
         <p class="descricao">Um RPG 2D que une o folclore japonês a um universo cyberpunk. Colecione 120 Yokais, evolua sua equipe e explore batalhas por turnos, atividades de festival e histórias em dois mundos.</p>
         <div class="matsuri-plataformas"><span>RPG 2D</span><span>Windows</span><span>Android</span></div>
-        <div class="acoes"><button class="botao" type="button" id="matsuri-gallery-open">Ver galeria do jogo <span aria-hidden="true">↗</span></button></div>
+        <div class="acoes"><a class="botao" href="https://our-matsuri-site.vercel.app/">Conhecer o jogo <span aria-hidden="true">↗</span></a></div>
       </div>
       <div class="matsuri-media">
         <button class="matsuri-poster" id="portfolio-trailer-open" type="button" aria-label="Assistir ao trailer oficial de Our Matsuri">
@@ -702,10 +702,6 @@ matsuriShotButtons.forEach(button => button.addEventListener('click', () => {
   showMatsuriPhoto(Number(button.dataset.photo));
   portfolioGallery.showModal();
 }));
-document.getElementById('matsuri-gallery-open').addEventListener('click', () => {
-  showMatsuriPhoto(0);
-  portfolioGallery.showModal();
-});
 portfolioGallery.querySelector('.photo-prev').addEventListener('click', () => showMatsuriPhoto(matsuriPhoto - 1));
 portfolioGallery.querySelector('.photo-next').addEventListener('click', () => showMatsuriPhoto(matsuriPhoto + 1));
 document.getElementById('portfolio-photo-close').addEventListener('click', () => portfolioGallery.close());
