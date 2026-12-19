@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GIVION | Desenvolvimento de sistemas, aplicativos e jogos</title>
-<meta name="description" content="Empresa de tecnologia que desenvolve sistemas sob medida, aplicativos, sites e jogos, da ideia ao lançamento. Criadora do Givtec, sistema para loja de celular.">
+<meta name="description" content="Empresa de tecnologia que desenvolve sistemas sob medida, aplicativos, sites e jogos, da ideia ao lançamento. Conheça o Givtec, sistema de gestão, e o RPG Our Matsuri.">
 <meta name="theme-color" content="#0F1115">
 <link rel="canonical" href="https://www.giviontech.com.br/">
 <meta name="robots" content="max-image-preview:large">
@@ -13,7 +13,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://www.giviontech.com.br/">
 <meta property="og:title" content="GIVION | Desenvolvimento de sistemas, aplicativos e jogos">
-<meta property="og:description" content="Empresa de tecnologia que desenvolve sistemas sob medida, aplicativos, sites e jogos, da ideia ao lançamento. Criadora do Givtec, sistema para loja de celular.">
+<meta property="og:description" content="Empresa de tecnologia que desenvolve sistemas sob medida, aplicativos, sites e jogos, da ideia ao lançamento. Conheça o Givtec, sistema de gestão, e o RPG Our Matsuri.">
 <meta property="og:image" content="https://www.giviontech.com.br/compartilhar.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="icon" href="icone-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="icone-180.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.giviontech.com.br/#empresa", "name": "GIVION", "alternateName": ["Givion Tech", "GIVION Technology & Innovation"], "url": "https://www.giviontech.com.br/", "logo": "https://www.giviontech.com.br/icone-512.png", "image": "https://www.giviontech.com.br/compartilhar.png", "description": "Empresa de tecnologia que desenvolve sistemas sob medida, aplicativos, sites e jogos, da ideia ao lançamento. Criadora do Givtec, sistema para loja de celular.", "slogan": "Beyond Technology", "areaServed": "BR", "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "telephone": "+55-19-99615-3852", "availableLanguage": "Portuguese"}}, {"@type": "WebSite", "@id": "https://www.giviontech.com.br/#site", "url": "https://www.giviontech.com.br/", "name": "GIVION", "inLanguage": "pt-BR", "publisher": {"@id": "https://www.giviontech.com.br/#empresa"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.giviontech.com.br/#empresa", "name": "GIVION", "alternateName": ["Givion Tech", "GIVION Technology & Innovation"], "url": "https://www.giviontech.com.br/", "logo": "https://www.giviontech.com.br/icone-512.png", "image": "https://www.giviontech.com.br/compartilhar.png", "description": "Empresa de tecnologia que desenvolve sistemas sob medida, aplicativos, sites e jogos, da ideia ao lançamento. Conheça o Givtec, sistema de gestão, e o RPG Our Matsuri.", "slogan": "Beyond Technology", "areaServed": "BR", "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "telephone": "+55-19-99615-3852", "availableLanguage": "Portuguese"}}, {"@type": "WebSite", "@id": "https://www.giviontech.com.br/#site", "url": "https://www.giviontech.com.br/", "name": "GIVION", "inLanguage": "pt-BR", "publisher": {"@id": "https://www.giviontech.com.br/#empresa"}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
@@ -207,6 +207,58 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
 .anima .manifesto h2.visto span{clip-path:inset(-10% 0 -10% 0)}
 
 @media (max-width:900px){.anima .passos li::after{width:100%}}
+/* Portfólio de jogos */
+.portfolio-jogos{position:relative;overflow:hidden;background:#15111e;border-top:1px solid var(--linha);padding:clamp(72px,9vw,112px) 0}
+.portfolio-jogos::before{content:"";position:absolute;inset:0;background:radial-gradient(65% 90% at 90% 15%,rgba(160,75,144,.16),transparent 70%);pointer-events:none}
+.portfolio-jogos .largura{position:relative}
+.portfolio-label{display:flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.16em;color:#d1a7d4;font-size:12px;font-weight:600;margin-bottom:24px}
+.portfolio-label::before{content:"";width:24px;height:2px;background:#d1a7d4}
+.matsuri-destaque{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:52px;align-items:center}
+.matsuri-destaque h2{font-size:clamp(2.8rem,6vw,5rem);letter-spacing:-.045em;margin:12px 0 10px}
+.matsuri-assinatura{color:#f2bfd2;font:500 17px var(--titulo);letter-spacing:.075em;text-transform:uppercase}
+.matsuri-destaque .descricao{color:#c9bfcf;margin:24px 0 0;max-width:49ch}
+.matsuri-plataformas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.matsuri-plataformas span{padding:5px 11px;border:1px solid #f2bfd244;font-size:12px;font-weight:600;color:#e4d4e9}
+.matsuri-destaque .acoes{margin-top:30px}
+.matsuri-destaque .botao{background:#e5b5da;color:#211426;border-color:#e5b5da;gap:12px}
+.matsuri-destaque .botao:hover{background:#f8d6e9}
+.matsuri-media{display:grid;grid-template-columns:1fr 1fr;gap:8px;min-width:0}
+.matsuri-poster{grid-column:1/-1;position:relative;border:1px solid #ffffff35;background:#130d1b;cursor:pointer;padding:0;overflow:hidden;display:block;color:white;text-align:left}
+.matsuri-poster img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;transition:transform .4s}
+.matsuri-poster:hover img{transform:scale(1.025)}
+.matsuri-poster::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#120d19dc,transparent 60%)}
+.matsuri-poster .play{position:absolute;z-index:1;left:50%;top:45%;transform:translate(-50%,-50%);display:grid;place-items:center;width:70px;height:70px;background:#18121cc9;border:2px solid #fff9;border-radius:50%;font-size:21px;color:white;box-shadow:0 7px 32px #0008}
+.matsuri-poster .poster-label{position:absolute;z-index:1;bottom:15px;left:19px;right:19px;display:flex;align-items:center;justify-content:space-between;gap:10px;font:600 14px var(--texto)}
+.matsuri-carousel{grid-column:1/-1;min-width:0}
+.matsuri-shots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.matsuri-shot{display:block;position:relative;padding:0;overflow:hidden;text-align:left;background:#211829;border:1px solid #ffffff30;color:#fff;cursor:zoom-in;min-width:0;transition:border-color .2s}
+.matsuri-shot:hover{border-color:#e5b5da}
+.matsuri-shot img{display:block;width:100%;height:auto;aspect-ratio:1680/936;object-fit:cover}
+.matsuri-shot .shot-label{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;font:500 12px/1.4 var(--texto);min-height:37px;color:#e7dbe9}
+.matsuri-shot .shot-label b{color:#e5b5da;font-size:15px}
+.matsuri-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;color:#c6b7cc;font-size:12px}
+.matsuri-controls .arrows{display:flex;gap:6px}
+.matsuri-controls button,.portfolio-gallery .photo-arrow{display:grid;place-items:center;min-width:38px;min-height:34px;border:1px solid #ffffff32;background:#211829;color:#f6e5fa;font-size:18px;cursor:pointer}
+.matsuri-controls button:hover,.portfolio-gallery .photo-arrow:hover{background:#49334c;border-color:#e5b5da}
+.portfolio-trailer{background:#15111e;color:white;width:min(1100px,94vw);max-height:92dvh;margin:auto;border:1px solid #ffffff40;padding:0}
+.portfolio-trailer::backdrop,.portfolio-gallery::backdrop{background:#07070ce8;backdrop-filter:blur(8px)}
+.portfolio-trailer .dialog-top,.portfolio-gallery .dialog-top{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;gap:15px}
+.portfolio-trailer .dialog-top h3,.portfolio-gallery .dialog-top h3{font-size:18px}
+.portfolio-trailer .dialog-top button,.portfolio-gallery .dialog-top button{flex:none;width:38px;height:38px;background:#ffffff15;color:white;border:1px solid #ffffff50;cursor:pointer;font-size:23px}
+.portfolio-trailer video{width:100%;display:block;max-height:77dvh;background:#000;aspect-ratio:16/9}
+.portfolio-gallery{background:#15111e;color:white;width:min(1200px,94vw);max-height:92dvh;margin:auto;border:1px solid #ffffff40;padding:0}
+.portfolio-photo-view{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;background:#0b0810}
+.portfolio-photo-view img{display:block;width:100%;height:auto;max-height:74dvh;object-fit:contain}
+.portfolio-gallery .photo-arrow{height:45px;border:0;background:transparent;font-size:24px}
+.portfolio-photo-count{padding:9px;text-align:center;font-size:12px;color:#c6b7cc}
+body:has(.portfolio-trailer[open]),body:has(.portfolio-gallery[open]){overflow:hidden}
+@media(max-width:520px){.matsuri-shot .shot-label{padding:6px 8px;font-size:11px;min-height:42px}.portfolio-photo-view{grid-template-columns:1fr 1fr}.portfolio-photo-view img{grid-column:1/-1;grid-row:1}.portfolio-photo-view .photo-prev{grid-column:1;grid-row:2}.portfolio-photo-view .photo-next{grid-column:2;grid-row:2}}
+@media(max-width:850px){.matsuri-destaque{grid-template-columns:1fr;gap:30px}.matsuri-destaque .descricao{max-width:62ch}.matsuri-media{max-width:780px}.portfolio-jogos .largura{width:min(1160px,100% - 40px)}}
+@media(max-width:520px){.portfolio-jogos .portfolio-label{margin-bottom:12px}.matsuri-destaque h2{font-size:2.9rem}.matsuri-poster .play{width:53px;height:53px;font-size:16px}.matsuri-poster .poster-label{font-size:12px;left:12px;right:12px;bottom:10px}}
+@media (max-width:900px){header nav{display:flex;gap:0;margin-left:auto}header nav a:not(.nav-jogos){display:none}header .botao{margin-left:0}}
+@media(max-width:520px){header nav a{font-size:13px}header .botao{font-size:12px;padding:0 10px;white-space:nowrap}header .marca{gap:5px}header .marca img{width:24px;height:28px}header .marca svg{width:75px}header .largura{width:calc(100% - 24px);gap:8px}}
+
+
 </style>
 </head>
 <body>
@@ -230,6 +282,7 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
     <nav aria-label="Principal">
       <a href="#servicos">Soluções</a>
       <a href="#givtec">Givtec</a>
+      <a class="nav-jogos" href="#jogos">Jogos</a>
       <a href="#empresa">A GIVION</a>
     </nav>
     <a class="botao" href="#contato">Fale conosco</a>
@@ -284,7 +337,7 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
       <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 14h20c8 0 11 22 5 22-4 0-5-6-9-6H18c-4 0-5 6-9 6-6 0-3-22 5-22zM16 19v8M12 23h8M31 21h.1M35 25h.1"/></svg>
       <h3>Jogos</h3>
       <p>Jogos e experiências interativas, do conceito à publicação, inclusive para marcas que querem ser lembradas.</p>
-      <a href="#contato" data-assunto="Jogo">Desenvolver meu jogo</a>
+      <a href="#jogos">Ver portfólio de jogos</a>
     </article>
   </div>
 </section>
@@ -356,6 +409,45 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
   </div>
 </section>
 
+<section class="portfolio-jogos" id="jogos">
+  <div class="largura">
+    <p class="portfolio-label">Portfólio · Jogos</p>
+    <article class="matsuri-destaque">
+      <div>
+        <p class="matsuri-assinatura">Two Worlds. One Destiny.</p>
+        <h2>Our Matsuri</h2>
+        <p class="descricao">Um RPG 2D que une o folclore japonês a um universo cyberpunk. Colecione 120 Yokais, evolua sua equipe e explore batalhas por turnos, atividades de festival e histórias em dois mundos.</p>
+        <div class="matsuri-plataformas"><span>RPG 2D</span><span>Windows</span><span>Android</span></div>
+        <div class="acoes"><button class="botao" type="button" id="matsuri-gallery-open">Ver galeria do jogo <span aria-hidden="true">↗</span></button></div>
+      </div>
+      <div class="matsuri-media">
+        <button class="matsuri-poster" id="portfolio-trailer-open" type="button" aria-label="Assistir ao trailer oficial de Our Matsuri">
+          <img src="matsuri/key-art.webp" width="1920" height="1080" loading="lazy" alt="Arte de Our Matsuri com um portal entre o festival japonês e o Distrito Cyberpunk">
+          <span class="play" aria-hidden="true">▶</span><span class="poster-label">Trailer oficial <span>1:07</span></span>
+        </button>
+        <div class="matsuri-carousel" aria-label="Capturas do Our Matsuri">
+          <div class="matsuri-shots" id="matsuri-shots">
+            <button class="matsuri-shot" type="button" data-photo="0"><img src="matsuri/06-izakaya.webp" width="1680" height="936" loading="lazy" alt="Izakaya"><span class="shot-label"><span>Izakaya</span><b aria-hidden="true">↗</b></span></button>
+            <button class="matsuri-shot" type="button" data-photo="1"><img src="matsuri/10-termas-cyberpunk.webp" width="1680" height="936" loading="lazy" alt="Águas Termais Cyberpunk"><span class="shot-label"><span>Águas Termais Cyberpunk</span><b aria-hidden="true">↗</b></span></button>
+          </div>
+          <div class="matsuri-controls"><span id="matsuri-range" aria-live="polite">1–2 de 10 imagens</span><div class="arrows"><button type="button" id="matsuri-prev" aria-label="Imagens anteriores">←</button><button type="button" id="matsuri-next" aria-label="Próximas imagens">→</button></div></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<dialog class="portfolio-trailer" id="portfolio-trailer" aria-labelledby="portfolio-trailer-title">
+  <div class="dialog-top"><h3 id="portfolio-trailer-title">Our Matsuri · Trailer oficial</h3><button type="button" id="portfolio-trailer-close" aria-label="Fechar trailer">×</button></div>
+  <video id="portfolio-video" controls playsinline preload="none" poster="matsuri/key-art.webp"><source src="matsuri/trailer.mp4" type="video/mp4">Seu navegador não suporta este vídeo.</video>
+</dialog>
+
+<dialog class="portfolio-gallery" id="portfolio-gallery" aria-labelledby="portfolio-photo-title">
+  <div class="dialog-top"><h3 id="portfolio-photo-title"></h3><button type="button" id="portfolio-photo-close" aria-label="Fechar imagem">×</button></div>
+  <div class="portfolio-photo-view"><button class="photo-arrow photo-prev" type="button" aria-label="Imagem anterior">‹</button><img id="portfolio-expanded" alt="" width="1680" height="936"><button class="photo-arrow photo-next" type="button" aria-label="Próxima imagem">›</button></div>
+  <p class="portfolio-photo-count" id="portfolio-photo-count" aria-live="polite"></p>
+</dialog>
+
 <section class="processo">
   <div class="largura">
     <div class="cabeca">
@@ -375,7 +467,7 @@ footer .assinatura{font:500 1.3rem var(--titulo);color:#fff}
   <div class="largura">
     <h2><span>Tecnologia com propósito.</span><span>Inovação sem limites.</span></h2>
     <div class="texto">
-      <p>Somos uma empresa de tecnologia dedicada a transformar ideias em soluções digitais. Desenvolvemos softwares, plataformas, aplicativos e experiências interativas, além de criar produtos próprios que resolvem desafios reais, como o Givtec.</p>
+      <p>Somos uma empresa de tecnologia dedicada a transformar ideias em soluções digitais. Desenvolvemos softwares, plataformas, aplicativos e experiências interativas, além de criar produtos próprios que resolvem desafios reais, como o Givtec e Our Matsuri.</p>
       <p>Nossa essência está em conectar criatividade, engenharia e visão estratégica para construir o que vem a seguir.</p>
     </div>
     <ul class="valores">
@@ -546,6 +638,105 @@ abas.forEach((b, i) => {
   }, { rootMargin: "1200px 0px" });
   antes.observe(document.getElementById("givtec"));
 })();
+</script>
+<script>
+const portfolioTrailer = document.getElementById('portfolio-trailer');
+const portfolioVideo = document.getElementById('portfolio-video');
+document.getElementById('portfolio-trailer-open').addEventListener('click', () => {
+  portfolioTrailer.showModal();
+  portfolioVideo.play().catch(() => {});
+});
+document.getElementById('portfolio-trailer-close').addEventListener('click', () => portfolioTrailer.close());
+portfolioTrailer.addEventListener('close', () => portfolioVideo.pause());
+portfolioTrailer.addEventListener('click', event => {
+  if (event.target !== portfolioTrailer) return;
+  const bounds = portfolioTrailer.getBoundingClientRect();
+  if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) portfolioTrailer.close();
+});
+
+const matsuriPhotos = [
+  ['06-izakaya.webp', 'Izakaya'],
+  ['10-termas-cyberpunk.webp', 'Águas Termais Cyberpunk'],
+  ['09-arcana-cyberpunk.webp', 'Combate Cyberpunk'],
+  ['08-masmorra-arcana.webp', 'Masmorra Arcana'],
+  ['01-festival-matsuri.webp', 'Festival tradicional'],
+  ['02-distrito-cyberpunk.webp', 'Distrito Cyberpunk'],
+  ['07-preparo-bebidas.webp', 'Preparação de bebidas'],
+  ['03-invocacao-lendaria.webp', 'Invocação lendária'],
+  ['04-colecao-yokais.webp', 'Coleção de Yokais'],
+  ['05-equipamentos.webp', 'Equipamentos e progressão']
+];
+const matsuriShotButtons = [...document.querySelectorAll('.matsuri-shot')];
+const portfolioGallery = document.getElementById('portfolio-gallery');
+const portfolioExpanded = document.getElementById('portfolio-expanded');
+let matsuriPair = 0;
+let matsuriPhoto = 0;
+
+function showMatsuriPair(start) {
+  matsuriPair = (start + matsuriPhotos.length) % matsuriPhotos.length;
+  matsuriShotButtons.forEach((button, offset) => {
+    const index = (matsuriPair + offset) % matsuriPhotos.length;
+    const [file, title] = matsuriPhotos[index];
+    const image = button.querySelector('img');
+    button.dataset.photo = String(index);
+    button.setAttribute('aria-label', `Ampliar ${title}`);
+    image.src = `matsuri/${file}`;
+    image.alt = title;
+    button.querySelector('.shot-label span').textContent = title;
+  });
+  document.getElementById('matsuri-range').textContent = `${matsuriPair + 1}–${matsuriPair + 2} de ${matsuriPhotos.length} imagens`;
+}
+
+function showMatsuriPhoto(index) {
+  matsuriPhoto = (index + matsuriPhotos.length) % matsuriPhotos.length;
+  const [file, title] = matsuriPhotos[matsuriPhoto];
+  portfolioExpanded.src = `matsuri/${file}`;
+  portfolioExpanded.alt = title;
+  document.getElementById('portfolio-photo-title').textContent = title;
+  document.getElementById('portfolio-photo-count').textContent = `${matsuriPhoto + 1} / ${matsuriPhotos.length}`;
+}
+
+document.getElementById('matsuri-prev').addEventListener('click', () => showMatsuriPair(matsuriPair - 2));
+document.getElementById('matsuri-next').addEventListener('click', () => showMatsuriPair(matsuriPair + 2));
+matsuriShotButtons.forEach(button => button.addEventListener('click', () => {
+  showMatsuriPhoto(Number(button.dataset.photo));
+  portfolioGallery.showModal();
+}));
+document.getElementById('matsuri-gallery-open').addEventListener('click', () => {
+  showMatsuriPhoto(0);
+  portfolioGallery.showModal();
+});
+portfolioGallery.querySelector('.photo-prev').addEventListener('click', () => showMatsuriPhoto(matsuriPhoto - 1));
+portfolioGallery.querySelector('.photo-next').addEventListener('click', () => showMatsuriPhoto(matsuriPhoto + 1));
+document.getElementById('portfolio-photo-close').addEventListener('click', () => portfolioGallery.close());
+portfolioGallery.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    showMatsuriPhoto(matsuriPhoto + (event.key === 'ArrowLeft' ? -1 : 1));
+  }
+});
+portfolioGallery.addEventListener('click', event => {
+  if (event.target !== portfolioGallery) return;
+  const bounds = portfolioGallery.getBoundingClientRect();
+  if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) portfolioGallery.close();
+});
+
+function onHorizontalSwipe(element, callback) {
+  let startX = 0;
+  let startY = 0;
+  element.addEventListener('touchstart', event => {
+    startX = event.changedTouches[0].clientX;
+    startY = event.changedTouches[0].clientY;
+  }, { passive: true });
+  element.addEventListener('touchend', event => {
+    const deltaX = event.changedTouches[0].clientX - startX;
+    const deltaY = event.changedTouches[0].clientY - startY;
+    if (Math.abs(deltaX) > 60 && Math.abs(deltaX) > Math.abs(deltaY)) callback(deltaX < 0 ? 1 : -1);
+  }, { passive: true });
+}
+onHorizontalSwipe(document.getElementById('matsuri-shots'), direction => showMatsuriPair(matsuriPair + 2 * direction));
+onHorizontalSwipe(portfolioExpanded, direction => showMatsuriPhoto(matsuriPhoto + direction));
+showMatsuriPair(0);
 </script>
 </body>
 </html>
